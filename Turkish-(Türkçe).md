@@ -18,9 +18,13 @@ Artık 'python lolasistan.py' diyerek botumuzu çalıştırabiliriz. Eğer hiçb
 
 ## Komut Ekleme
 Komut eklemek için komut öneki size yeterli olur. Varsayılan olarak '!' ayarladık. Değiştirmediyseniz kullanım şekli:
-'!komut vereceği cevap devam edebilir.'
+
+`!komut vereceği cevap devam edebilir.`
+
 Örneğin:
-'!selam Selam, ben bir botum ve size yardımcı olacağım.'
+
+`!selam Selam, ben bir botum ve size yardımcı olacağım.`
+
 Bu durumda bota **selam** yazan bir kişi **Selam, ben bir botum ve size yardımcı olacağım.** cevabını alacaktır. Ekleyeceğiniz komutlar tek kelime olmak zorunda, ama cevabı istediğiniz kadar uzun olabilir.
 
 ## Komut Silme
