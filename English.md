@@ -1,5 +1,5 @@
 # Installation
-**This document has been created for Linux-based systems. If you are not using linux or you want ALWAYS online bot you may use server. You can get a server from digitalocean, Its so easy. If you register from my refferal URL you get $5. You can buy a month server with it.
+**This document has been created for Linux-based systems. If you are not using linux or you want ALWAYS online bot you may use server. You can get a server from digitalocean, Its so easy. If you register from my refferal URL you get $5. You can buy a month server with it.**
 
 **My refferal digitalocean link: https://m.do.co/c/079639130fc5**
 
