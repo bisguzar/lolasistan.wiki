@@ -18,15 +18,19 @@ You may change other configurations but not need. All of this! Now change config
 'python lolasistan.py' for start bot. If you didn't see any error Its mean bot is online and accepting every friend requests.
 
 ## Add Command
-Just need command prefix. Default: '!' 
+Just need command prefix. Default: '!'
 how to use:
-'!command Respond to this command.'
+
+`!command Respond to this command.`
+
 example:
-'!hi Hello, Im a bot and I want help you.'
+
+`!hi Hello, Im a bot and I want help you.`
+
 If you send a message to bot like be **hi** you get **Im a bot and I want help you.** reply.
 
 ## Delete  Command
-Use '!del commandName' for delete command. 
+Use `!del commandName` for delete command. 
 If you use '!del hi' **hi** commans now unavaible. If you write **hi** now bot cant answer ;)
 
 Its okey. Dont forgot use this commands on game chat. Set yourself admin!
